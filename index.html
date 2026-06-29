@@ -3,34 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio</title>
+    <title>Portfólio - Leo</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  
-    <header>
-        <div class="interface">
-            <div class="logo">
-                <a href="#">
-                    <img src="assets/logo.png" alt="logo Leo">
-                </a>
-            </div><!--logo-->
+    
+    <header class="cabecalho">
+        <div class="logo">
+            <a href="#" class="logo-texto">Léo</a>
+        </div>
 
-            <nav class="menu-desktop">
-                <ul>
-                    <li><a href="#">Sobre Mim</a></li>
-                    <li><a href="#">Meus Projetos</a></li>
-                    <li><a href="#">Contato</a></li>
-                </ul>
-            </nav>
-
-            <div class="btn-contato">
-                <a href="#">
-                    <button>Contato</button>
-                </a>
-            </div><!--btn--contato-->
-        </div><!--interface-->
-
+        <nav class="menu">
+            <a href="#sobre">Sobre Mim</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </nav>
     </header>
+
+    <main>
+        <section id="sobre" class="secao">
+            <h2>Sobre Mim</h2>
+                <div class="sobre-conteudo">
+                    <img src="assets/minha-foto.JPG" alt="Foto do Léo" class="minha-foto">
+                    <div class="sobre-textos">
+                        <p>Olá! Eu sou o Leonardo de Paula. Sou graduando de Ciências da Computação na UFMG. E meus principais interesses atualmente são:</p>
+                        <ul class="lista-sobre">
+                            <li>Desenvolvimento em Backend e Front-End;</li>
+                            <li>Cibersegurança;</li>
+                            <li>Tecnologias voltadas para a área da saúde;</li>
+                        </ul>
+                    </div>
+             </div>
+        </section>
+
+        <section id="projetos" class="secao fundo-branco">
+            <h2>Meus Projetos</h2>
+            
+            <div class="grid-projetos">
+                <div class="card-projeto">
+                    <h3>Estacionamento Inteligente</h3>
+                    <p>Simulador em C++ para gerenciar a logística de um estacionamento.</p>
+                </div>
+                <div class="card-projeto">
+                    <h3>Sistema de Gerenciamento de Unidades de Conservação</h3>
+                    <p>Banco de Dados que visa monitorar Unidades de Conservação.   </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="secao">
+            <h2>Contato</h2>
+            <p>Para entrar em contato comigo. Me mande um email:</p>
+            <p><strong>leomirandahp@gmail.com</strong></p>
+        </section>
+    </main>
+
+    <footer class="rodape">
+    </footer>
 
 </body>
 </html>
